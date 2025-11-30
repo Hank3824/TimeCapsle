@@ -1,0 +1,5 @@
+{
+  "name": "TimeCapsule",
+  "description": "A morphing desktop widget that changes with the time of day, featuring a minimalist To-Do list and Ledger.",
+  "requestFramePermissions": []
+}
